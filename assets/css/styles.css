@@ -1,0 +1,80 @@
+:root {
+    --bg: #f6f6f6;
+    --surface: #ffffff;
+    --ink: #111111;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+}
+
+body {
+    background: radial-gradient(circle at 0% 0%, #ffffff 0%, #f2f2f2 55%, #ebebeb 100%);
+    color: var(--ink);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.navbar-brand {
+    letter-spacing: 0.08em;
+}
+
+.hero-section {
+    background: linear-gradient(140deg, #ffffff 0%, #ececec 100%);
+    border: 1px solid var(--border);
+}
+
+.product-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border: 1px solid var(--border);
+    background: var(--surface);
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.08);
+}
+
+.product-image {
+    height: 240px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--border);
+}
+
+.text-truncate-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card {
+    border-radius: 1rem;
+}
+
+.btn-dark {
+    background: #111111;
+    border-color: #111111;
+}
+
+.btn-dark:hover {
+    background: #000000;
+    border-color: #000000;
+}
+
+.border-top,
+.border,
+.list-group-item,
+.table > :not(caption) > * > * {
+    border-color: var(--border) !important;
+}
+
+.small,
+.text-muted {
+    color: var(--muted) !important;
+}
+
+@media (max-width: 768px) {
+    .product-image {
+        height: 200px;
+    }
+}
